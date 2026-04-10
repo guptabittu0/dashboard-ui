@@ -1,6 +1,14 @@
 import Link from "next/link";
 import { ArrowRight, ExternalLink, Sparkles } from "lucide-react";
 import { Button } from "@/components/ui/button";
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "6 Free Auth Page Designs — Login, Register, OTP",
+  description:
+    "6 free, production-ready authentication page templates: glassmorphism, split-screen, minimal, multi-step, and OTP/2FA. Built with Next.js 16 and shadcn/ui.",
+};
+
 
 const VARIANTS = [
   {

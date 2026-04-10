@@ -14,8 +14,9 @@ import {
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Pricing — Nexus Admin",
-  description: "Choose the plan that fits your team. Free forever, no credit card required.",
+  title: "Free Pricing Page Template — SaaS Pricing UI",
+  description:
+    "Free SaaS pricing page template with 3-tier pricing cards, feature comparison table, FAQ, and sales CTA. Built with Next.js 16 and shadcn/ui.",
 };
 
 const PLANS = [

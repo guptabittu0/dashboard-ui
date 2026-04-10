@@ -40,6 +40,7 @@ import {
   Inbox,
   MessageCircle,
   DollarSign,
+  Palette,
 } from "lucide-react";
 
 // ---- Navigation Data ----
@@ -118,6 +119,7 @@ const navigation: NavGroup[] = [
       },
       { title: "Pricing", href: "/pricing", icon: CreditCard },
       { title: "Chat Cost Calculator", href: "/chat-price", icon: DollarSign, badge: "New" },
+      { title: "Theme Editor", href: "/theme-editor", icon: Palette, badge: "New" },
       {
         title: "Utility Pages",
         href: "/coming-soon",
