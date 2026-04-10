@@ -29,6 +29,7 @@ import {
 } from "lucide-react";
 import { format } from "date-fns";
 
+
 const paymentIcons: Record<string, string> = {
   credit_card: "💳",
   paypal: "🅿️",

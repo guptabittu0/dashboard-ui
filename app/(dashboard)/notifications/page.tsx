@@ -12,6 +12,7 @@ import { Bell, Package, CreditCard, UserPlus, AlertTriangle, CheckCircle2, Info,
 import { formatDistanceToNow } from "date-fns";
 import { cn } from "@/lib/utils";
 
+
 interface Notification {
   id: string;
   type: "order" | "user" | "payment" | "alert" | "system";

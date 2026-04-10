@@ -18,6 +18,7 @@ import {
 } from "@/components/ui/dropdown-menu";
 import { Plus, MoreHorizontal, Pencil, Trash2, Eye, Copy, Star } from "lucide-react";
 
+
 const categoryColors: Record<string, string> = {
   electronics: "bg-info/10 text-info",
   software: "bg-primary/10 text-primary",

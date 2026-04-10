@@ -1,5 +1,16 @@
-import { PageWrapper } from "@/components/layout/PageWrapper";
+import type { Metadata } from "next";
+
+export const metadata: Metadata = {
+  title: "Reports — Free Admin Dashboard Template",
+  description:
+    "Filterable reports with chart previews and data summaries. Part of the free Nexus Admin Next.js + shadcn/ui dashboard.",
+  robots: { index: false, follow: false },
+};
+
+
 import { SectionHeader } from "@/components/layout/SectionHeader";
+import { PageWrapper } from "@/components/layout/PageWrapper";
+
 import { Card, CardContent, CardHeader, CardTitle, CardDescription } from "@/components/ui/card";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
@@ -10,6 +21,7 @@ import {
 } from "lucide-react";
 import { revenueChartData } from "@/lib/mock-data";
 import { format } from "date-fns";
+
 
 const reports = [
   { id: "r1", title: "Monthly Revenue Summary", type: "financial", status: "ready", size: "2.4 MB", generated: "2026-04-10T06:00:00Z", icon: DollarSign },

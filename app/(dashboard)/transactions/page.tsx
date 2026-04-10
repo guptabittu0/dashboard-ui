@@ -15,6 +15,7 @@ import { Download, TrendingUp, TrendingDown, ArrowLeftRight, MoreHorizontal, Eye
 import { format } from "date-fns";
 import { cn } from "@/lib/utils";
 
+
 interface Transaction {
   id: string;
   description: string;
@@ -102,7 +103,15 @@ const columns: ColumnDef<Transaction>[] = [
   {
     accessorKey: "status",
     header: "Status",
-    cell: ({ row }) => <StatusBadge variant={row.original.status as "completed" | "pending" | "failed" | "refunded"} />,
+    cell: ({ row }) => {
+      const statusMap = {
+        completed: "success",
+        pending: "pending",
+        failed: "failed",
+        refunded: "refunded",
+      } as const;
+      return <StatusBadge variant={statusMap[row.original.status]} />;
+    },
   },
   {
     accessorKey: "date",

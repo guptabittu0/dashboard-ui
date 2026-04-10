@@ -10,6 +10,7 @@ import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { Plus, MoreHorizontal, GripVertical } from "lucide-react";
 import { cn } from "@/lib/utils";
 
+
 interface KanbanCard {
   id: string;
   title: string;

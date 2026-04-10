@@ -17,6 +17,7 @@ import {
 import { Plus, MoreHorizontal, Eye, Download, Printer, Send, Trash2 } from "lucide-react";
 import { format } from "date-fns";
 
+
 interface Invoice {
   id: string;
   number: string;

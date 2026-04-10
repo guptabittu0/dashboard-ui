@@ -50,8 +50,8 @@ export type RegisterStep1Values = z.infer<typeof registerStep1Schema>;
 
 // ---- Register (Step 2: Plan Selection) ----
 export const registerStep2Schema = z.object({
-  plan: z.enum(["free", "pro", "enterprise"], {
-    required_error: "Please select a plan",
+  plan: z.enum(["free", "pro", "enterprise"] as const, {
+    message: "Please select a plan",
   }),
 });
 

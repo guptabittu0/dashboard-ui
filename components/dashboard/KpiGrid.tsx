@@ -1,10 +1,11 @@
 "use client";
 
+import { type LucideIcon } from "lucide-react";
 import { StatsCard } from "@/components/ui/StatsCard";
 import { DollarSign, ShoppingCart, Users, Target } from "lucide-react";
 import { kpiStats } from "@/lib/mock-data";
 
-const iconMap: Record<string, React.ElementType> = {
+const iconMap: Record<string, LucideIcon> = {
   DollarSign,
   ShoppingCart,
   Users,

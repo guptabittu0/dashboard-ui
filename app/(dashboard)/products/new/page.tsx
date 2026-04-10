@@ -51,7 +51,8 @@ export default function AddProductPage() {
     setValue,
     formState: { errors },
   } = useForm<ProductFormValues>({
-    resolver: zodResolver(productSchema),
+    // eslint-disable-next-line @typescript-eslint/no-explicit-any
+    resolver: zodResolver(productSchema) as any,
     defaultValues: { status: "in_stock", stock: 0 },
   });
 
