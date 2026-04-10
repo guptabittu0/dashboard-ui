@@ -101,6 +101,8 @@ export default function ForgotPasswordPage() {
           <p className="mt-4 text-xs text-white/40">
             Didn&apos;t receive the email?{" "}
             <button
+              type="button"
+              aria-label="Resend password reset email"
               className="text-primary hover:text-primary/80 transition-colors"
               onClick={() => setIsSuccess(false)}
             >

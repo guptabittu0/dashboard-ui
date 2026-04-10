@@ -171,6 +171,7 @@ export default function VerifyOtpPage() {
         {canResend ? (
           <button
             onClick={handleResend}
+            aria-label="Resend verification code"
             className="mx-auto flex items-center gap-1.5 text-sm text-primary transition-colors hover:text-primary/80"
           >
             <RefreshCw className="h-3.5 w-3.5" />

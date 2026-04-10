@@ -219,6 +219,7 @@ export default function RegisterPage() {
               />
               <button
                 type="button"
+                aria-label="Toggle password visibility"
                 className="absolute right-3 top-1/2 -translate-y-1/2 text-white/30 hover:text-white/60 transition-colors"
                 onClick={() => setShowPassword(!showPassword)}
               >

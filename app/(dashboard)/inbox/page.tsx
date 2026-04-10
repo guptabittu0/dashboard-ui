@@ -200,7 +200,7 @@ function ComposeModal({ onClose }: { onClose: () => void }) {
         {/* Header */}
         <div className="flex items-center justify-between bg-muted/60 px-4 py-3">
           <span className="text-sm font-semibold">New Message</span>
-          <button onClick={onClose} className="rounded-md p-1 text-muted-foreground hover:bg-muted hover:text-foreground transition-colors">
+          <button onClick={onClose} aria-label="Close email" className="rounded-md p-1 text-muted-foreground hover:bg-muted hover:text-foreground transition-colors">
             <X className="h-4 w-4" />
           </button>
         </div>

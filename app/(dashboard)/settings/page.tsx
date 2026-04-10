@@ -432,6 +432,7 @@ export default function SettingsPage() {
                         </code>
                         <button
                           onClick={() => setShowKey(showKey === key.name ? null : key.name)}
+                          aria-label={showKey === key.name ? `Hide ${key.name} API key` : `Show ${key.name} API key`}
                           className="text-muted-foreground hover:text-foreground transition-colors"
                         >
                           {showKey === key.name ? (
@@ -446,7 +447,7 @@ export default function SettingsPage() {
                         Created {key.created} · Last used {key.lastUsed}
                       </p>
                     </div>
-                    <Button variant="ghost" size="icon-sm" className="text-muted-foreground hover:text-destructive">
+                    <Button variant="ghost" size="icon-sm" aria-label={`Delete ${key.name} API key`} className="text-muted-foreground hover:text-destructive">
                       <Trash2 className="h-4 w-4" />
                     </Button>
                   </div>

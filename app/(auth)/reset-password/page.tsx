@@ -85,6 +85,7 @@ export default function ResetPasswordPage() {
             />
             <button
               type="button"
+              aria-label={showPassword ? "Hide new password" : "Show new password"}
               className="absolute right-3 top-1/2 -translate-y-1/2 text-white/30 hover:text-white/60 transition-colors"
               onClick={() => setShowPassword(!showPassword)}
             >
@@ -138,6 +139,7 @@ export default function ResetPasswordPage() {
             />
             <button
               type="button"
+              aria-label={showConfirm ? "Hide confirm password" : "Show confirm password"}
               className="absolute right-3 top-1/2 -translate-y-1/2 text-white/30 hover:text-white/60 transition-colors"
               onClick={() => setShowConfirm(!showConfirm)}
             >

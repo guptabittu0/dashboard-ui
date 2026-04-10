@@ -124,6 +124,7 @@ export default function CalendarPage() {
                     {dayEvents.slice(0, 2).map((event) => (
                       <button
                         key={event.id}
+                        aria-label={`Event: ${event.title} at ${event.time}`}
                         className={cn(
                           "flex w-full items-center gap-1.5 rounded-md px-1.5 py-0.5 text-left text-[11px] font-medium transition-opacity hover:opacity-80",
                           event.color,

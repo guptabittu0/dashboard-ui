@@ -66,7 +66,6 @@ export default function AddProductPage() {
     setIsLoading(true);
     await new Promise((r) => setTimeout(r, 1500));
     setIsLoading(false);
-    console.log({ ...data, tags });
     toast.success("Product created!", { description: `"${data.name}" has been added to your catalog.` });
     router.push("/products");
   };
@@ -185,6 +184,7 @@ export default function AddProductPage() {
                       {tag}
                       <button
                         type="button"
+                        aria-label={`Remove tag: ${tag}`}
                         className="ml-0.5 rounded hover:text-destructive"
                         onClick={() => setTags((prev) => prev.filter((t) => t !== tag))}
                       >
